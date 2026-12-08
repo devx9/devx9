@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Dev Patel 👋
 
-<!--
-**devx9/devx9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics & Communication Engineering student (B.Tech, Charusat University) focused on **embedded systems and IoT**. I'm currently an Embedded Systems Intern at Epsilon Electronics.
 
-Here are some ideas to get you started:
+## What I work with
+- **Languages:** Embedded C/C++, Python, Verilog HDL
+- **Microcontrollers:** ARM Cortex-M (STM32), ESP32, ESP32-S3, Arduino
+- **Protocols:** UART, I2C, SPI, I2S, CAN, MQTT, WebSocket, LoRa
+- **Tools:** ESP-IDF, STM32CubeIDE, Arduino IDE, EasyEDA, Linux
+- **Hardware:** circuit design, PCB design, sensor interfacing, FPGA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+| Project | Stack |
+|---|---|
+| [IoT Multi-Sensor Monitoring System](https://github.com/devx9/I2c-bus-MQTT-Dashboard) | STM32F103, ESP32, MPU-9250, AM2320, I2C, UART, MQTT |
+| Mr. DP – Bilingual Voice Assistant | ESP32-S3, ESP-IDF, WebSocket, Whisper STT, LLM |
+| LoRa-Based Private GPS Tracker | ESP32, NEO-6M, EBYTE E32 LoRa, Leaflet.js |
+
+*Code for the voice assistant and tracker is private. Available on request.*
+
+## Contact
+📧 devpatel.dnb@gmail.com · [LinkedIn](https://www.linkedin.com/in/dev-patel-398327309/)
